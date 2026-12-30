@@ -1,0 +1,10 @@
+# Java compiled files
+*.class
+bin/
+
+# IDE files
+.vscode/
+
+# Local database credentials
+.env
+config.properties
